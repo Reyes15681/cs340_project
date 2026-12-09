@@ -15,7 +15,7 @@ Our team investigated whether compiler optimization makes it harder to reverse e
 ## Artifact Inventory
 
 ```
-level 1 /            # note: the folder name ends in a space
+level 1 /            
   Makefile
   prasen_level1.cpp    strcmp against a string literal
   lucas_level1.cpp     std::string == comparison
